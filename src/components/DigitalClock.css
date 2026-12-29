@@ -1,0 +1,49 @@
+
+.clock-card {
+  width: 550px;
+  max-width: 100%;
+  margin: 40px auto 25px;
+  padding: 45px 25px;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.time-display {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  font-size: clamp(40px, 10vw, 75px);
+  font-weight: bold;
+  font-family: monospace;
+}
+
+.hours {
+  color: #1e3a8a;
+}
+
+.minutes {
+  color: #2563eb;
+}
+
+.seconds {
+  color: #38bdf8;
+}
+
+.colon {
+  color: #94a3b8;
+}
+
+.date-display {
+  margin-top: 20px;
+  color: #475569;
+  font-size: 20px;
+}
+
+.subtitle {
+  margin-top: 10px;
+  color: #94a3b8;
+  font-size: 14px;
+}
