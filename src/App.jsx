@@ -1,11 +1,11 @@
 
-import LiveTextPreview from './components/LiveTextPreview'
+import PasswordToggle from './components/PasswordToggle'
 import './App.css'
 
 function App() {
   return (
     <div className="app">
-      <LiveTextPreview />
+      <PasswordToggle />
     </div>
   )
 }
