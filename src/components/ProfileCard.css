@@ -1,0 +1,56 @@
+
+.profile-card {
+  width: 280px;
+  background-color: white;
+  border-radius: 15px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+  padding-bottom: 20px;
+}
+
+.card-header {
+  height: 65px;
+}
+
+.profile-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid white;
+  margin-top: -48px;
+  position: relative;
+}
+
+.profile-details {
+  padding: 10px 15px;
+}
+
+.profile-details h2 {
+  font-size: 21px;
+  margin: 8px 0;
+}
+
+.designation {
+  color: #2563eb;
+  margin: 5px 0 15px;
+}
+
+.profile-details hr {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 15px 0;
+}
+
+.email-label {
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 5px;
+}
+
+.email {
+  font-size: 14px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
